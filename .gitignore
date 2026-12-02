@@ -1,0 +1,9 @@
+build/
+.vscode/
+*.exe
+*.obj
+*.o
+*.pdb
+CMakeCache.txt
+CMakeFiles/
+boost_1_92_0/
